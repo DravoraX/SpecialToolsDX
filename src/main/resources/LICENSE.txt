@@ -1,0 +1,9 @@
+SpecialToolsDX
+Author: DrvaoraX
+Licensed to: DravoraX
+
+DravoraX may use, operate, modify and build this plugin and its source
+for its servers. No permission for third-party redistribution or resale
+is granted by this license. All other rights reserved.
+
+The server APIs and build dependencies remain under their respective licenses.

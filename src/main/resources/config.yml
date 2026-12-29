@@ -1,0 +1,36 @@
+# SpecialToolsDX • Licensed to DravoraX
+# Run /stdx reload after editing. Invalid settings keep the previous configuration.
+default-tier: diamond
+# Only the special ability expires. Use permanent, 30m, 12h, 7d, etc.
+default-duration: permanent
+disabled-worlds: []
+# Applies to both starting blocks and extra targets. Block entities are always skipped.
+excluded-blocks:
+  - BEDROCK
+  - BARRIER
+  - SPAWNER
+  - TRIAL_SPAWNER
+  - VAULT
+  - REINFORCED_DEEPSLATE
+  - BUDDING_AMETHYST
+  - END_PORTAL_FRAME
+  - RESPAWN_ANCHOR
+  - TNT
+  - INFESTED_STONE
+  - INFESTED_DEEPSLATE
+# Extra blocks per tick per player, 1–16. Tree limit includes the starting log.
+blocks-per-tick: 8
+max-tree-logs: 128
+# Stop before breaking a worn-out tool on an extra block.
+save-last-durability: true
+sound: true
+# Colours use Bukkit & formatting. Changes apply to newly issued items.
+names:
+  pickaxe: "&lRift Pickaxe"
+  axe: "&lCanopy Axe"
+  shovel: "&lDune Shovel"
+# Set a level to 0 to omit that enchantment.
+enchantments:
+  efficiency: 5
+  unbreaking: 3
+  mending: 1

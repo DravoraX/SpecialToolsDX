@@ -1,0 +1,22 @@
+name: SpecialToolsDX
+version: '1.0.0'
+main: com.dravorax.specialtoolsdx.SpecialToolsDX
+api-version: '1.21.11'
+folia-supported: true
+author: DrvaoraX
+description: "Precision mining, excavation and tree felling. Licensed to DravoraX."
+commands:
+  specialtoolsdx:
+    aliases: [stdx, specialtools]
+    description: View tools, switch modes, or manage SpecialToolsDX.
+    usage: /<command> help
+permissions:
+  specialtoolsdx.use:
+    description: Use the special abilities in survival.
+    default: true
+  specialtoolsdx.give:
+    description: Issue tools through the command and inventory menu.
+    default: op
+  specialtoolsdx.reload:
+    description: Reload settings and stop current work.
+    default: op
